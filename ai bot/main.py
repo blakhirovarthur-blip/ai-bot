@@ -2,7 +2,7 @@ import telebot
 from logic import get_class
 
 # Замени 'TOKEN' на токен твоего бота
-bot = telebot.TeleBot("8772739863:AAG6_b-WjuwIdboCYB-g0Mcz0ZYYEGRHHWU")
+bot = telebot.TeleBot("your token)
 
 @bot.message_handler(commands=['start'])
 def send_welcome(message):
