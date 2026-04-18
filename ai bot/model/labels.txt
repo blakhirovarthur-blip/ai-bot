@@ -1,0 +1,6 @@
+0 glock
+1 tec 9
+2 p350
+3 berettas
+4 deagle
+5 R8
